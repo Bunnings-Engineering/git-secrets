@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: git-secrets
+  title: Git Secrets
+  tags:
+    - cmdb
+    - dail-team
+  annotations:
+    backstage.io/kubernetes-label-selector: 'false'
+    github.com/project-slug: Bunnings-Engineering/git-secrets
+  namespace: bunnings-engineering
+  description: >-
+    Prevents you from committing secrets and credentials into git repositories
+spec:
+  owner:
+    - group:default/dail-integration-platforms-iop
+    - group:default/dail-integration-platforms
+  type: resource
+  lifecycle: production
